@@ -1,19 +1,19 @@
-<h1 align="center"> Hi there 👋 I am Madiba.</h1>
-<h3 align="center"><b>ALX cohort 14 - Female | US ARMY | Web developer | Cloud Admin - in progress 🚀</b></h3>
+# Hi there 👋 I’m Madiba.
 
+I’m a web developer, a U.S. Army soldier, and part of ALX Cohort 14. I’m learning cloud administration and putting those skills to work on MilGrad, an independent education planner for military-connected students.
 
-<p align="center"> <img src="https://badges.frapsoft.com/os/v2/open-source.svg?v=103)](https://github.com/mediba123" alt="madiba123" /> </p>
+## What I’m building
 
-<p align="center"> <a href="https://twitter.com/medibagh" target="blank"><img src="https://img.shields.io/twitter/follow/medibagh1?logo=twitter&style=for-the-badge" alt="medibagh" /></a> </p>
+When you’re fitting college around Army life, even picking your next course can take some digging. Which credits has your school already counted? What still needs an advisor’s review? I’m building MilGrad to help students keep track of those answers and plan their next semester.
 
-- 🔭 I’m currently just learning by working
+MilGrad uses HTML, CSS, and JavaScript for the interface and Supabase for sign-in and saved plans. One detail I’ve been working on is the transfer-credit search. Students should be able to find a course whether they type `BMGT 364` or `BMGT364`.
 
-- 📝 I regularly write articles on [https://medium.com/@edwinaewusiebandoh/](https://medium.com/@edwinaewusiebandoh)
+[Try MilGrad](https://mymilgrad.com/) · [Explore the project on GitHub](https://github.com/mediba123/milgrad-beta)
 
-- 💬 Ask me about **Anything relating to the internet**
+## Around the web
 
-- 📫 How to reach me **edwinabandoh2@gmail.com**
+I share my writing on Medium. Feel free to reach out about web development, learning cloud administration, or planning a degree while serving.
 
-![github-contribution-grid-snake](https://user-images.githubusercontent.com/90142173/154796318-e529fdc7-2132-4ce7-8417-06b71cf02506.svg)
- 
- 
+[Medium](https://medium.com/@edwinaewusiebandoh/) · [X / Twitter](https://twitter.com/medibagh) · [edwinabandoh2@gmail.com](mailto:edwinabandoh2@gmail.com)
+
+![Animated GitHub contribution grid](https://user-images.githubusercontent.com/90142173/154796318-e529fdc7-2132-4ce7-8417-06b71cf02506.svg)
