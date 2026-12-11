@@ -1,19 +1,30 @@
-# Hi there 👋 I’m Madiba.
+<p><img width="100%" src="./assets/madiba/profile-card.svg" alt="Madiba (@mediba123), U.S. Army soldier and web developer. ALX Cohort 14. Learning cloud administration." /></p>
 
-I’m a web developer, a U.S. Army soldier, and part of ALX Cohort 14. I’m learning cloud administration and putting those skills to work on MilGrad, an independent education planner for military-connected students.
+## Hey, I’m Madiba 👋
 
-## What I’m building
+I’m a soldier and web developer learning cloud administration. I build around questions I’ve had myself. When you’re balancing college with Army life, one of the biggest is figuring out which credits actually count toward your degree.
 
-When you’re fitting college around Army life, even picking your next course can take some digging. Which credits has your school already counted? What still needs an advisor’s review? I’m building MilGrad to help students keep track of those answers and plan their next semester.
+That’s what got me working on **MilGrad**. It helps military-connected students track courses, review possible transfer credits, and decide what to ask their advisor before signing up for another class.
 
-MilGrad uses HTML, CSS, and JavaScript for the interface and Supabase for sign-in and saved plans. One detail I’ve been working on is the transfer-credit search. Students should be able to find a course whether they type `BMGT 364` or `BMGT364`.
+<p><a href="https://mymilgrad.com/"><img width="49%" src="./assets/madiba/milgrad.svg" alt="Try MilGrad, an independent degree planner for military-connected students" /></a> <a href="https://github.com/mediba123/milgrad-beta"><img width="49%" src="./assets/madiba/source.svg" alt="Explore MilGrad’s source code, roadmap and beta updates" /></a></p>
 
-[Try MilGrad](https://mymilgrad.com/) · [Explore the project on GitHub](https://github.com/mediba123/milgrad-beta)
+### In my toolkit
 
-## Around the web
+| Building the interface | Accounts and data | Learning now |
+| --- | --- | --- |
+| HTML · CSS · JavaScript | Supabase · PostgreSQL | Cloud administration |
 
-I share my writing on Medium. Feel free to reach out about web development, learning cloud administration, or planning a degree while serving.
+<details>
+<summary><strong>What I’m working on in MilGrad</strong></summary>
 
-[Medium](https://medium.com/@edwinaewusiebandoh/) · [X / Twitter](https://twitter.com/medibagh) · [edwinabandoh2@gmail.com](mailto:edwinabandoh2@gmail.com)
+One recent improvement is [a change to transfer-credit search](https://github.com/mediba123/milgrad-beta/pull/4). A student looking for a course should get the same results whether they type `BMGT 364`, `BMGT-364`, or `BMGT364`.
 
-![Animated GitHub contribution grid](https://user-images.githubusercontent.com/90142173/154796318-e529fdc7-2132-4ce7-8417-06b71cf02506.svg)
+[Explore the MilGrad roadmap](https://github.com/mediba123/milgrad-beta/blob/main/ROADMAP.md)
+
+</details>
+
+### Find me online
+
+[My writing on Medium](https://medium.com/@edwinaewusiebandoh/) · [X / Twitter](https://twitter.com/medibagh) · [Email me](mailto:edwinabandoh2@gmail.com) · [All repositories](https://github.com/mediba123?tab=repositories)
+
+![Animated contribution grid](https://user-images.githubusercontent.com/90142173/154796318-e529fdc7-2132-4ce7-8417-06b71cf02506.svg)
